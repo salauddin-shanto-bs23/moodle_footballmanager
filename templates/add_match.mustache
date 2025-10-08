@@ -1,0 +1,24 @@
+<div id="add-match-form">
+    <div class="field">
+        <label for="team_a"> {{team_a}} </label>
+        <input type="text" id="team_a" name="team_a">
+    </div>
+    <div class="field">
+        <label for="team_b">{{team_b}}</label>
+        <input type="text" id="team_b" name="team_b">
+    </div>
+    <div class="field">
+        <label for="score_a">{{score_a}}</label>
+        <input type="number" id="score_a" name="score_a" min="0">
+    </div>
+    <div class="field">
+        <label for="score_b">{{score_b}}</label>
+        <input type="number" id="score_b" name="score_b" min="0">
+    </div>
+    <div class="field">
+        <label for="match_date">{{match_date}}</label>
+        <input type="date" id="match_date" name="match_date">
+    </div>
+    <button id="submit-match" class="btn btn-primary">{{submit}}</button>
+    <div id="match-result"></div>
+</div>

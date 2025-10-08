@@ -1,0 +1,21 @@
+<div class="match-list">
+    {{#matches}}
+        <div class="match-item" data-id="{{id}}">
+            <strong>{{team_a}}</strong> {{score_a}} - {{score_b}} <strong>{{team_b}}</strong>
+            <span>{{date}}</span>
+            {{#can_delete}}
+                <button class="delete-match btn btn-danger">Delete</button>
+            {{/can_delete}}
+        </div>
+    {{/matches}}
+
+    {{^matches}}
+        <div class="alert alert-info">No matches found.</div>
+    {{/matches}}
+</div>
+
+<div class="add-button-container" style="margin-bottom: 20px;">
+    <a href="{{addmatchurl}}" class="btn btn-primary">
+        {{addbuttontext}}
+    </a>
+</div>
